@@ -80,3 +80,4 @@
 {"fetch_id": "2026-12-15T03:30:24.370339+00:00-49455463177", "fetched_at_utc": "2026-12-15T03:30:24.370339+00:00", "state": "error", "reason": "2026-12-15 不在holidays.yaml清單內卻回傳空資料，可能是上游異常", "resolved_data_date": null}
 {"fetch_id": "2026-12-16T02:54:31.124732+00:00-49705451383", "fetched_at_utc": "2026-12-16T02:54:31.124732+00:00", "state": "error", "reason": "2026-12-16 不在holidays.yaml清單內卻回傳空資料，可能是上游異常", "resolved_data_date": null}
 {"fetch_id": "2026-12-16T17:54:37.322085+00:00-49864971448", "fetched_at_utc": "2026-12-16T17:54:37.322085+00:00", "state": "ok", "reason": null, "resolved_data_date": "2026-12-16"}
+{"fetch_id": "2026-12-17T14:14:50.103380+00:00-50073078069", "fetched_at_utc": "2026-12-17T14:14:50.103380+00:00", "state": "ok", "reason": null, "resolved_data_date": "2026-12-17"}
